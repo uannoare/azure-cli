@@ -777,3 +777,4 @@
 2025-06-30 00:40:36 fix encoding issue
 2025-06-11 10:03:30 add helper function
 2025-05-29 14:40:49 better error handling
+2025-06-04 12:20:41 increase test coverage
