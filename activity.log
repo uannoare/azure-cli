@@ -746,3 +746,4 @@
 2025-10-31 09:11:21 fix edge case
 2025-07-26 19:32:46 stabilize build
 2025-01-30 10:38:03 rollback changes
+2025-07-04 19:51:04 simplify logic
